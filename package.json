@@ -1,0 +1,51 @@
+{
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/build-engine-bundle.mjs && next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "build:engine": "node scripts/build-engine-bundle.mjs",
+    "assets:build": "node scripts/build-assets.mjs",
+    "assets:validate": "node scripts/validate-assets.mjs",
+    "check:assets": "node scripts/check-assets-config.mjs && node scripts/validate-assets.mjs",
+    "test:asset-system": "node scripts/asset-system-smoke.mjs",
+    "test:character-system": "node scripts/character-animation-smoke.mjs",
+    "test:scene-assets": "node scripts/scene-assets-smoke.mjs",
+    "test:audio-system": "node scripts/audio-system-smoke.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
+    "@fontsource/outfit": "^5.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/three": "^0.187.0",
+    "@vercel/blob": "^2.9.0",
+    "dotenv": "17.3.1",
+    "drizzle-orm": "0.45.2",
+    "lucide-react": "^1.88.0",
+    "next": "16.4.6",
+    "pg": "8.20.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-java": "^2.12.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "swr": "^2.5.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.10",
+    "esbuild": "^0.28.2",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  }
+}
